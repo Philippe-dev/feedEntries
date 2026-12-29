@@ -1,4 +1,5 @@
 <?php
+
 /**
  * @brief feedEntries, a plugin for Dotclear 2
  *

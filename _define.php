@@ -1,4 +1,5 @@
 <?php
+
 /**
  * @brief feedEntries, a plugin for Dotclear 2
  *
@@ -16,11 +17,11 @@ if (isset($this) && is_object($this) && method_exists($this, 'registerModule') &
         'feedEntries',
         'Integrate feed entries in your templates',
         'Pep and contributors',
-        '3.1',
+        '3.2',
         [
-            'date'     => '2026-08-15T00:00:08+0100',
+            'date'     => '2026-12-29T00:00:08+0100',
             'requires' => [
-                ['core', '2.39'],
+                ['core', '2.40'],
                 ['TemplateHelper'],
             ],
             'permissions' => 'My',

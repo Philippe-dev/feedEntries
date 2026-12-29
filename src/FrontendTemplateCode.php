@@ -131,13 +131,13 @@ class FrontendTemplateCode
         array $_params_,
         string $_tag_
     ): void {
-        $fmt = App::blog()->settings->system->date_format;
+        $fmt = App::blog()->settings()->get('system')->getStr('date_format', false);
         if (!empty($attr['format'])) {
             $fmt = $attr['format'];
         }
 
         echo App::frontend()->context()::global_filters(
-            \Dotclear\Helper\Date::str($fmt, App::frontend()->context()->feed->items[App::frontend()->context()->feed_idx]->TS, App::blog()->settings->system->blog_timezone),
+            \Dotclear\Helper\Date::str((string) $fmt, App::frontend()->context()->feed->items[App::frontend()->context()->feed_idx]->TS, App::blog()->settings()->get('system')->getStr('blog_timezone', false)),
             $_params_,
             $_tag_
         );
